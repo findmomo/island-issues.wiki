@@ -1,0 +1,1 @@
+Your privacy is important to us. Findmomo-Island game itself does not collect your data, except for [Google Admob ads](https://admob.google.com/home). Google Admob maybe collect your advertising identifier. Anyone can [limit Ad tracking](https://support.apple.com/guide/iphone/limit-ad-targeting-iphf60a6a256/ios) through iPhone privacy settings.
